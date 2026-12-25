@@ -1,107 +1,125 @@
-<h1 align="center">Arnav Joshi</h1>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg">
+  <img src="assets/hero-wide-light.svg" alt="Arnav Joshi. I build AI systems that show their evidence, and say so when they have none." width="100%">
+</picture>
 
 <p align="center">
-  <b>AI/ML Engineer</b> &nbsp;·&nbsp; Agentic Systems, Backend &amp; Production ML
+  <a href="https://arnavjoshi.tech">arnavjoshi.tech</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arnav-joshi-038693291/">LinkedIn</a> &nbsp;&nbsp;
+  <a href="mailto:arnavjoshi020@gmail.com">arnavjoshi020@gmail.com</a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arnav-joshi-038693291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:arnavjoshi020@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Arnav020"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+I am a final-year Computer Science student at Thapar Institute. In 2026 I worked on cloud AI at Samsung R&D Institute Bengaluru and on research ML at IIT Delhi. The projects below share one habit: they are built so that you can check them.
 
----
+## Selected work
 
-### About
+<a href="https://github.com/Arnav020/Tap-Trace">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/taptrace-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/taptrace-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/taptrace-wide-dark.svg">
+  <img src="assets/taptrace-wide-light.svg" alt="TapTrace: winner of Samsung PRISM GenAI Hackathon 3.0. 100% exact deeplinks on a 37-case benchmark." width="100%">
+</picture>
+</a>
+<p align="right"><a href="https://github.com/Arnav020/Tap-Trace">Code</a> &nbsp; <a href="https://taptrace-abmd.onrender.com/">Live demo</a> &nbsp; <a href="https://youtu.be/72Otbd-1QvM">Video</a></p>
 
-I build AI systems that hold up in production — multi-agent LLM pipelines with failover and circuit breakers, Go backends that survive injected faults, and ML models shipped behind real APIs instead of notebooks. Comfortable across the stack: Python/Go services, Postgres, Docker/Kubernetes, and the LLM orchestration layer on top.
+<a href="https://github.com/Arnav020/anxiaway">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/anxiaway-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/anxiaway-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/anxiaway-wide-dark.svg">
+  <img src="assets/anxiaway-wide-light.svg" alt="AnxiAway: winner of the Agentic AI Hackathon 2026. An agentic anxiety-care prototype." width="100%">
+</picture>
+</a>
+<p align="right"><a href="https://github.com/Arnav020/anxiaway">Code</a></p>
 
-- 💼 **Currently** — Cloud AI/ML at **Samsung R&D Institute Bengaluru**, building a RAG pipeline and agentic decision layer for a Kubernetes operations assistant.
-- 🎓 **B.Tech Computer Science**, Thapar Institute of Engineering and Technology (2023–2027) — CGPA **9.57**, Merit Scholarship for three consecutive years.
-- 🛠 **Working with** — agentic AI architectures, distributed systems, MLOps, and full-stack product engineering.
-- 📬 **Open to** — AI/ML Engineer and SDE roles, internships, and open-source collaboration.
+<a href="https://github.com/Arnav020/Pramaan-RAKSHAM">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pramaan-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/pramaan-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pramaan-wide-dark.svg">
+  <img src="assets/pramaan-wide-light.svg" alt="Pramaan: Special Prize at RAKSHAM. A proof layer for money messages." width="100%">
+</picture>
+</a>
+<p align="right"><a href="https://github.com/Arnav020/Pramaan-RAKSHAM">Code</a> &nbsp; <a href="https://13-207-22-33.sslip.io">Live demo</a></p>
 
----
+<a href="https://github.com/Arnav020/AngioLens">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/angiolens-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/angiolens-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/angiolens-wide-dark.svg">
+  <img src="assets/angiolens-wide-light.svg" alt="AngioLens: per-artery coronary risk. ROC-AUC 0.927 for overall CAD, n = 303." width="100%">
+</picture>
+</a>
+<p align="right"><a href="https://github.com/Arnav020/AngioLens">Code</a> &nbsp; <a href="https://angiolens-6rx9.onrender.com/">Live demo</a> &nbsp; <a href="https://youtu.be/R_DU726G0Zs">Video</a></p>
 
-### Featured Projects
+<a href="https://github.com/Arnav020/Sentinel-RAG">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sentinel-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/sentinel-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sentinel-wide-dark.svg">
+  <img src="assets/sentinel-wide-light.svg" alt="Sentinel-RAG: refused all 28 questions its corpus could not answer." width="100%">
+</picture>
+</a>
+<p align="right"><a href="https://github.com/Arnav020/Sentinel-RAG">Code</a></p>
 
-**[SynthSales — Agentic AI Sales CRM](https://github.com/Arnav020)** &nbsp;`Python` `FastAPI` `Next.js` `PostgreSQL` `TypeScript`<br>
-Production-grade multi-agent CRM: an 8-agent pipeline covering research → scoring → contact discovery → outreach → follow-up → reply classification, with status-driven state transitions, 4-way concurrent workers, and snapshot-based rollback for safe re-runs. Fault tolerance via a 3-provider LLM failover chain (Gemini/Groq/OpenRouter) and search-backend failover behind a circuit breaker; cost control via a free DNS/MX email-verification path with caching that skips paid API calls.
+<a href="https://github.com/Arnav020/Failure-Injection-Observability-Engine">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/faults-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/faults-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/faults-wide-dark.svg">
+  <img src="assets/faults-wide-light.svg" alt="Failure Injection and Observability Engine, written in Go." width="100%">
+</picture>
+</a>
+<p align="right"><a href="https://github.com/Arnav020/Failure-Injection-Observability-Engine">Code</a></p>
 
-**[Failure Injection & Observability Engine](https://github.com/Arnav020)** &nbsp;`Go` `Goroutines` `Docker` `Distributed Systems`<br>
-Go fault-injection backend simulating five real-world failure modes (latency, timeout, error, flaky) through goroutine worker pools, with structured JSON logging for end-to-end request observability. Ships with a concurrent log-analysis engine computing P95/P99 latencies across five root-cause detection rules; multi-stage Docker builds shrank the deployment image from 300MB to 20MB (**93% reduction**).
+## More projects
 
-**[Linear.app Clone — Issue Tracker](https://github.com/Arnav020)** &nbsp;`Next.js 15` `TypeScript` `PostgreSQL` `Supabase`<br>
-High-fidelity project management platform with keyboard-first workflows, command-palette navigation, and drag-and-drop Kanban boards. Real-time multi-user collaboration through Supabase Realtime and PostgreSQL, with optimistic UI updates that cut perceived update latency to near-zero under concurrent edits.
+| Project | What it is |
+|:--|:--|
+| [SynthSales](https://github.com/Arnav020/SynthSales-Agentic-AI-Sales-CRM) | Eight-agent B2B outreach pipeline with provider failover. Team of three<br><sub>FastAPI, PostgreSQL, Next.js</sub> |
+| [Proof of Done](https://github.com/Arnav020/proof-of-done) | Payments captured only for work an AI inspector can verify<br><sub>PayPal, Playwright, TypeScript</sub> |
+| [LedgerLens](https://github.com/Arnav020/ledgerlens) | Cross-document fraud checks that point to the exact source region<br><sub>Document AI, evidence graph</sub> |
+| [Spotter](https://github.com/Arnav020/spotter) | Camera watches a hands-on procedure and stops on a skipped safety step<br><sub>Vision-language models</sub> |
+| [Fringe](https://github.com/Arnav020/fringe) | Communication boards for non-speaking people, built from what they love<br><sub>Agents, Qloo</sub> |
+| [Signalpost](https://github.com/Arnav020/SignalPost) | Company research where every fact carries its source. No LLM<br><sub>Python</sub> |
+| [Halo CME Detection](https://github.com/Arnav020/Halo-CME-Detection) | Solar storm detection from Aditya-L1 data: 100% recall, 85% accuracy on the held-out split<br><sub>XGBoost, FastAPI</sub> |
+| [Rhizotomos](https://github.com/Arnav020/rhizotomos) | Which ancient herbal claims has modern research actually tested?<br><sub>PubMed, GBIF</sub> |
+| [Speech Emotion Recognition](https://github.com/Arnav020/Speech-Emotion-Recognition-App) | Emotion from raw audio, 89.1% accuracy<br><sub>Wav2Vec2, PyTorch</sub> |
+| [Self-Pruning Network](https://github.com/Arnav020/Self-Pruning-Neural-Network) | A network that learns which of its weights to drop<br><sub>PyTorch</sub> |
+| [Multilingual TTS Benchmark](https://github.com/Arnav020/Multilingual-TTS-Benchmark) | XTTS-v2, MMS-TTS and Bark compared<br><sub>LoRA, PEFT</sub> |
+| [NetSage](https://github.com/Arnav020/NetSage-AI) | Network fault diagnosis with mandatory human review<br><sub>Python</sub> |
 
-**[Halo CME Detection System](https://github.com/Arnav020)** &nbsp;`Python` `XGBoost` `scikit-learn` `Streamlit`<br>
-End-to-end ML pipeline on ISRO Aditya-L1 solar-wind telemetry. Feature selection narrowed 8 candidates to 4 via class-separability screening; a soft-voting ensemble (Random Forest, XGBoost, Logistic Regression) hit **85% accuracy with zero false negatives** on 43 labeled event windows, deployed as a public Streamlit app.
+## Experience
 
-**[Speech Emotion Recognition](https://github.com/Arnav020)** &nbsp;`PyTorch` `Wav2Vec2` `Streamlit`<br>
-Emotion classification from raw audio using Wav2Vec2 embeddings fused with handcrafted acoustic features, trained across 3 benchmark datasets with augmentation — **89.1% accuracy**, served through an interactive inference app.
+**Samsung R&D Institute Bengaluru**, Research Intern, Cloud AI/ML. July to December 2026.<br>
+A retrieval-augmented pipeline and agentic decision layer for a Kubernetes operations assistant.
 
----
+**IIT Delhi, FE2B Lab**, AI/ML Intern. May to July 2026.<br>
+Signal classification and denoising for noisy acoustic data: 95.56% cross-validated accuracy across 90 recordings.
 
-### Tech Stack
+**Aigetai**, AI Developer Intern.<br>
+NLP pipelines and diffusion models.
 
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+## Recognition
 
-**Backend & Databases**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+- **Winner**, Samsung PRISM GenAI Hackathon 3.0, competing solo
+- **Winner**, Agentic AI Hackathon 2026 (Ulster University and AMSE), with my team
+- **Top 50 of 35,000+ teams**, Amazon ML Challenge 2026
+- **Special Prize and national Grand Finalist**, RAKSHAM AI Cybersecurity Hackathon (IIT Delhi and Amazon)
+- **Top 1500 worldwide**, Google Big Code Competition
+- **National Semi-Finalist**, Flipkart GRiD 8.0
+- **Merit Scholarship** three years running, B.Tech CSE, CGPA 9.57
 
-**AI/ML & Generative AI**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+## Toolbox
 
-**DevOps & MLOps**<br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
+| Area | Tools |
+|:--|:--|
+| **Languages** | Python, Go, C++, TypeScript, SQL |
+| **AI and ML** | PyTorch, scikit-learn, XGBoost, Hugging Face, LangGraph, LangChain, Qdrant, RAGAS |
+| **Backend and data** | FastAPI, Node.js, PostgreSQL, MongoDB, Supabase |
+| **Ship and observe** | Docker, Kubernetes, GitHub Actions, AWS, Prometheus, Grafana, MLflow, DVC |
 
-**Frontend**<br>
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
----
-
-### Experience
-
-**Samsung R&D Institute, Bengaluru** — Cloud AI/ML &nbsp;·&nbsp; *Jul 2026 – Dec 2026*<br>
-Building a Retrieval-Augmented Generation pipeline for an AI-powered cloud-operations and Kubernetes assistant, enriching natural-language queries with application-specific context. Designing an agentic decision layer that lets users accept or reject AI-recommended Kubernetes actions, orchestrating multiple LLM backends behind a single troubleshooting interface.
-
-**IIT Delhi — FE2B Lab** — AI/ML Intern &nbsp;·&nbsp; *May 2026 – Jul 2026*<br>
-Built signal-classification and adaptive denoising pipelines for low-amplitude acoustic data in high-noise conditions, reaching **95.56%** cross-validated accuracy across 90 recordings. Developed MATLAB/Python data-processing pipelines across 6 experimental configurations.
-
----
-
-### Achievements
-
-- **Top 1500 globally** — Google Big Code Competition
-- **National Semi-Finalist** — Flipkart GRiD 8.0
-- **Merit Scholarship**, three consecutive years — ranked among the top students in Computer Science at Thapar Institute
-
----
-
-<p align="center">
-  <i>Open to AI/ML Engineer and SDE opportunities — <a href="mailto:arnavjoshi020@gmail.com">arnavjoshi020@gmail.com</a></i>
-</p>
+<sub>Every graphic here is generated by <a href="scripts/build_assets.py">one script</a>, with light, dark and phone layouts. No third-party widgets.</sub>
