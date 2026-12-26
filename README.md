@@ -45,16 +45,6 @@ I am a final-year Computer Science student at Thapar Institute. In 2026 I worked
 </a>
 <p align="right"><a href="https://github.com/Arnav020/Pramaan-RAKSHAM">Code</a> &nbsp; <a href="https://13-207-22-33.sslip.io">Live demo</a></p>
 
-<a href="https://github.com/Arnav020/AngioLens">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/angiolens-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/angiolens-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/angiolens-wide-dark.svg">
-  <img src="assets/angiolens-wide-light.svg" alt="AngioLens: per-artery coronary risk. ROC-AUC 0.927 for overall CAD, n = 303." width="100%">
-</picture>
-</a>
-<p align="right"><a href="https://github.com/Arnav020/AngioLens">Code</a> &nbsp; <a href="https://angiolens-6rx9.onrender.com/">Live demo</a> &nbsp; <a href="https://youtu.be/R_DU726G0Zs">Video</a></p>
-
 <a href="https://github.com/Arnav020/Sentinel-RAG">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sentinel-phone-dark.svg">
